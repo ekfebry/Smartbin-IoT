@@ -1,0 +1,4 @@
+0 330ml
+1 600ml
+2 1500ml
+3 non_botol
